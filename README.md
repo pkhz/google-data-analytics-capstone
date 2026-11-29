@@ -489,3 +489,6 @@ GitHub Copilot using the **MAI Code 2** model was used for dataset interpretatio
 
 ## Project Scope
 This analysis focuses on gaming market opportunity in Southeast Asia, with a particular emphasis on countries where the dataset offers the strongest coverage and the most relevant comparables. The project uses market-level indicators to identify opportunity patterns and compare countries using a consistent framework.
+
+## Coursera Certificate
+https://coursera.org/share/940697763152ca8fde0115081e55fef7
